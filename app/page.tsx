@@ -193,7 +193,7 @@ export default function Home() {
       <div className="px-10 py-14">
         {/* Início */}
         <section id="inicio">
-          <div className="grid grid-cols-3 py-10">
+          <div className="grid lg:grid-cols-3 grid-cols-2 py-10">
             <div className="bg-[#0d1117] rounded-xl font-mono col-span-2">
               {/* barra de título */}
               <div className="bg-[#161b22] px-4 py-3 flex gap-2 border-b border-[#21262d]">
@@ -235,7 +235,7 @@ export default function Home() {
               </div>
             </div>
           </div>
-          <div className="grid grid-cols-3 gap-8">
+          <div className="grid lg:grid-cols-3 grid-cols-1 gap-8">
             {/* Frontend */}
             <Card className={iosStile}>
               <CardHeader>
@@ -256,7 +256,7 @@ export default function Home() {
                   desenvolvimento enorme como dev.
                 </h1>
               </CardContent>
-              <CardFooter className="flex gap-2">
+              <CardFooter className="md:flex grid grid-cols-2 gap-2">
                 {front.map((item) => (
                   <div key={item.id}>
                     <Badge className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-sm shadow-lg text-[#8083FF]">
@@ -285,7 +285,7 @@ export default function Home() {
                   banco de dados, regras de negócio e sistemas.
                 </h1>
               </CardContent>
-              <CardFooter className="flex gap-2">
+              <CardFooter className="md:flex grid grid-cols-2 gap-2">
                 {back.map((item) => (
                   <div key={item.id}>
                     <Badge className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-sm shadow-lg text-[#8083FF]">
@@ -314,7 +314,7 @@ export default function Home() {
                   de um ser maior que o outro.
                 </h1>
               </CardContent>
-              <CardFooter className="flex gap-2">
+              <CardFooter className="md:flex grid grid-cols-2 gap-2">
                 {frame.map((item) => (
                   <div key={item.id}>
                     <Badge className="backdrop-blur-xl bg-white/5 border border-white/10 rounded-sm shadow-lg text-[#8083FF]">
@@ -329,8 +329,8 @@ export default function Home() {
 
         {/* Sobre */}
         <section id="sobre" className=" py-20">
-          <div className="flex gap-5">
-            <div className="flex flex-col gap-6 pb-10">
+          <div className="flex md:flex-row flex-col gap-5">
+            <div className="flex flex-col items-center gap-6 pb-10">
               <Image
                 src="/img_cut.jpeg"
                 alt=""
@@ -361,7 +361,7 @@ export default function Home() {
                 </Link>
               </div>
             </div>
-            <div className="flex flex-col gap-2 px-16 py-10 text-gray-300">
+            <div className="flex flex-col gap-2 md:px-16 md:py-10 mb-20 text-gray-300">
               <h1 className="text-4xl font-bold">Pedro Arthur</h1>
               <div className="flex gap-2 text-[#6366f1]">
                 <MapPin />
@@ -409,7 +409,7 @@ export default function Home() {
             </div>
           </Card>
           {/* Experiência, educação e skill */}
-          <div className="grid grid-cols-3 gap-5 py-10">
+          <div className="grid lg:grid-cols-3 grid-cols-1 lg:gap-5 py-10">
             <div className="flex flex-col col-span-2 gap-5">
               {/* Experiências */}
               <Card className={iosStile}>
@@ -417,7 +417,7 @@ export default function Home() {
                   Minhas Experiências
                 </CardTitle>
                 <CardContent>
-                  <div className="grid grid-cols-3 gap-10">
+                  <div className="grid md:grid-cols-3 grid-cols-1 md:gap-10 gap-5">
                     {/* Início e Fim */}
                     <div className="flex flex-col gap-1">
                       <h1 className="text-[#8083FF]">2025 - Presente</h1>
@@ -445,7 +445,7 @@ export default function Home() {
                 <CardTitle className="text-[#6366f1] text-2xl font-extrabold px-6">
                   Minhas Skills
                 </CardTitle>
-                <CardContent className="grid grid-cols-3 items-center gap-10">
+                <CardContent className="grid md:grid-cols-3 grid-cols-1 items-center gap-10">
                   {skills.map((skill) => (
                     <div key={skill.id}>
                       <h1 className="text-gray-400">{skill.titulo}</h1>
@@ -465,7 +465,7 @@ export default function Home() {
               </Card>
             </div>
             {/* Educação */}
-            <Card className={iosStile}>
+            <Card className={`${iosStile} lg:mt-0 mt-5`}>
               <CardTitle className="text-[#6366f1] text-2xl font-extrabold px-6">
                 Conhecimento
               </CardTitle>
@@ -584,10 +584,100 @@ export default function Home() {
         </section>
         <section id="contato" className="pt-10">
           <Divisor titulo="Contatos" />
-          <div className="grid grid-cols-3 gap-10">
-            <Card className={`${iosStile} col-span-2`}>
+          <div className="grid lg:grid-cols-3 grid-cols-1 gap-10">
+            <Card className={`${iosStile} p-1.5`}>
+              <div className="flex flex-col gap-5 px-10">
+                <h1 className="pt-5 font-extrabold text-2xl text-[#8083FF]">
+                  Contatos
+                </h1>
+                {/* mail */}
+                <Link
+                  href={`mailto:pedroarthurzp@gmail.com`}
+                  className="text-indigo-500 hover:text-indigo-600"
+                  title="Enviar E-mail"
+                >
+                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0">
+                        <Mail className="w-5 h-5" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
+                          E-mail
+                        </p>
+                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
+                          pedroarthurzp@gmail.com
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+                {/* telefone */}
+                <Link
+                  href={`tel:2799935072`}
+                  className="text-indigo-500 hover:text-indigo-600"
+                  title="Ligar"
+                >
+                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-black shrink-0">
+                        <Phone className="w-5 h-5" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
+                          Telefone
+                        </p>
+                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
+                          (27) 99935-0572
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+                {/* linkedin */}
+                <Link
+                  href={`https://www.linkedin.com/in/pedro-arthur-zuccolotto-pereira-056327310/`}
+                  className="text-indigo-500 hover:text-indigo-600"
+                  title="Enviar E-mail"
+                >
+                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
+                    <div className="flex items-center gap-3">
+                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-blue-600 shrink-0">
+                        <FaLinkedin className="w-5 h-5" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
+                          Linkedin
+                        </p>
+                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
+                          Pedro Arthur Zuccolotto Pereira
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+                <div className="flex justify-center gap-4 py-5">
+                  <Link href="https://github.com/PedroAZP">
+                    <Button className={socialButtonClass}>
+                      <FaGithub className="w-5! h-5!" />
+                    </Button>
+                  </Link>
+                  <Link href="https://www.instagram.com/pedro.a.z.pereira/">
+                    <Button className={socialButtonClass}>
+                      <FaInstagram className="w-5! h-5!" />
+                    </Button>
+                  </Link>
+                  <Link href="https://wa.me/5527999350572?text=Olá%20bom%20dia!%20Vim%20por%20meio%20do%20seu%20portifolio%20e%20gostaria%20de%20saber%20mais">
+                    <Button className={socialButtonClass}>
+                      <FaWhatsapp className="w-5! h-5!" />
+                    </Button>
+                  </Link>
+                </div>
+              </div>
+            </Card>
+            <Card className={`${iosStile} lg:col-span-2`}>
               <form onSubmit={handleSubmit}>
-                <div className="grid grid-cols-2 gap-10 px-10 text-white">
+                <div className="grid md:grid-cols-2 grid-cols-1 gap-10 px-10 text-white">
                   <div className="flex flex-col gap-1">
                     Nome Completo
                     <Input
@@ -613,7 +703,7 @@ export default function Home() {
                       className="border border-[#8083FF]"
                     />
                   </div>
-                  <div className="col-span-2 flex flex-col gap-1">
+                  <div className="md:col-span-2 flex flex-col gap-1">
                     Nome do Projeto{" "}
                     <Input
                       value={formData.project}
@@ -625,7 +715,7 @@ export default function Home() {
                       className="border border-[#8083FF]"
                     />
                   </div>
-                  <div className="col-span-2 flex flex-col gap-1">
+                  <div className="md:col-span-2 flex flex-col gap-1">
                     Mais Detalhes sobre o Projeto{" "}
                     <Textarea
                       value={formData.details}
@@ -644,96 +734,6 @@ export default function Home() {
                   </div>
                 </div>
               </form>
-            </Card>
-            <Card className={`${iosStile} p-1.5`}>
-              <div className="flex flex-col gap-5 px-10">
-                <h1 className="pt-5 font-extrabold text-2xl text-[#8083FF]">
-                  Contatos
-                </h1>
-                {/* mail */}
-                <Link
-                  href={`mailto:pedroarthurzp@gmail.com`}
-                  className="text-indigo-500 hover:text-indigo-600"
-                  title="Enviar E-mail"
-                >
-                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-indigo-600 shrink-0">
-                        <Mail className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
-                          E-mail
-                        </p>
-                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
-                          pedroarthurzp@gmail.com
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-                {/* telefone */}
-                <Link
-                  href={`tel:2799935072`}
-                  className="text-indigo-500 hover:text-indigo-600"
-                  title="Ligar"
-                >
-                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-black shrink-0">
-                        <Phone className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
-                          Telefone
-                        </p>
-                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
-                          (27) 99935-0572
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-                {/* linkedin */}
-                <Link
-                  href={`https://www.linkedin.com/in/pedro-arthur-zuccolotto-pereira-056327310/`}
-                  className="text-indigo-500 hover:text-indigo-600"
-                  title="Enviar E-mail"
-                >
-                  <div className="p-3 rounded-xl bg-[#8083FF]/10 hover:bg-[#6366f1]/20 transition-colors border border-[#8083FF] hover:border-[#6366f1] hover:scale-[1.03]">
-                    <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-lg bg-indigo-50 flex items-center justify-center text-blue-600 shrink-0">
-                        <FaLinkedin className="w-5 h-5" />
-                      </div>
-                      <div>
-                        <p className="text-xs text-slate-400 font-medium leading-none mb-1">
-                          Linkedin
-                        </p>
-                        <p className="text-sm font-semibold text-white truncate max-w-37.5 sm:max-w-50">
-                          Pedro Arthur Zuccolotto Pereira
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                </Link>
-                <div className="flex gap-4 py-5">
-                  <Link href="https://github.com/PedroAZP">
-                    <Button className={socialButtonClass}>
-                      <FaGithub className="w-5! h-5!" />
-                    </Button>
-                  </Link>
-                  <Link href="https://www.instagram.com/pedro.a.z.pereira/">
-                    <Button className={socialButtonClass}>
-                      <FaInstagram className="w-5! h-5!" />
-                    </Button>
-                  </Link>
-                  <Link href="https://wa.me/5527999350572?text=Olá%20bom%20dia!%20Vim%20por%20meio%20do%20seu%20portifolio%20e%20gostaria%20de%20saber%20mais">
-                    <Button className={socialButtonClass}>
-                      <FaWhatsapp className="w-5! h-5!" />
-                    </Button>
-                  </Link>
-                </div>
-              </div>
             </Card>
           </div>
         </section>

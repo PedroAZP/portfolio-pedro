@@ -30,11 +30,11 @@ export default function NavBar() {
     >
       <div
         className={cn(
-          "grid grid-cols-3 transition-all duration-300 shadow-sm backdrop-blur-md px-10 text-[#8083FF] py-4",
+          "grid md:grid-cols-3 grid-cols-1 transition-all duration-300 shadow-sm backdrop-blur-md px-10 text-[#8083FF] py-4",
           isScrolled ? "backdrop-blur-xl bg-white/5" : "bg-[#0B1C30]",
         )}
       >
-        <div className="flex gap-2 col-span-1">
+        <div className="md:flex gap-2 hidden">
           <SquareTerminal />
           <span>pedro_arthur</span>
         </div>
