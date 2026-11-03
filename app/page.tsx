@@ -494,7 +494,21 @@ export default function Home() {
           <div className="flex flex-col gap-10">
             {/* Projeto 1 */}
             <Card className={`grid grid-cols-3 ${iosStile} px-5`}>
-              <div></div>
+              <div>
+                <Link
+                  href=""
+                  target="_blank"
+                  className="group inline-block overflow-hidden rounded-sm"
+                >
+                  <Image
+                    src="/clubededesconto.png"
+                    alt="Clube de Desconto"
+                    width={500}
+                    height={500}
+                    className="rounded-sm border-2 border-white/10 shadow-lg transition-all duration-300 ease-out group-hover:scale-105 group-hover:-translate-y-1 group-hover:border-white/40 group-hover:shadow-2xl"
+                  />
+                </Link>
+              </div>
               <div className="col-span-2 text-white">
                 O Clube de Desconto da Prefeitura de Cariacica é um projeto Full
                 Stack que desenvolvi integralmente, sendo responsável desde o
@@ -522,17 +536,20 @@ export default function Home() {
                 </div>
               </div>
             </Card>
+            {/* Projeto 2 */}
             <Card className={`grid grid-cols-3 ${iosStile} px-5`}>
               <div className="col-span-2 text-white">
-                O Clube de Desconto da Prefeitura de Cariacica é um projeto Full
-                Stack que desenvolvi integralmente, sendo responsável desde o
-                front-end e back-end até a modelagem e configuração do banco de
-                dados.
-                <br /> O objetivo da plataforma é oferecer benefícios e
-                descontos exclusivos para servidores públicos em lojas parceiras
-                do município. O sistema conta também com um painel
-                administrativo completo (Backoffice), permitindo o gerenciamento
-                (cadastro, atualização e desativação) de parceiros e usuários.
+                O Inova Cariacica é uma plataforma Full Stack desenvolvida
+                integralmente por mim para a Prefeitura de Cariacica, abrangendo
+                desde a criação do front-end e back-end até a modelagem e
+                configuração do banco de dados.
+                <br /> O objetivo é fazer com que o cidadão seja capaz de se
+                atualizar sobre as noticias de inovação e eventos do mesmo
+                tópico que estão ocorrendo na cidade. O sistema conta também com
+                um painel administrativo completo (Backoffice), permitindo o
+                gerenciamento (cadastro, atualização e desativação) de noticias,
+                eventos e usuários (a criação de usuários é por meio de
+                convites).
                 <br />
                 <span className="font-bold">Stack Tecnológica utilizada:</span>
                 <br />
@@ -549,35 +566,20 @@ export default function Home() {
                   ambiente de desenvolvimento do banco de dados.
                 </div>
               </div>
-              <div></div>
-            </Card>
-            <Card className={`grid grid-cols-3 ${iosStile} px-5`}>
-              <div></div>
-              <div className="col-span-2 text-white">
-                O Clube de Desconto da Prefeitura de Cariacica é um projeto Full
-                Stack que desenvolvi integralmente, sendo responsável desde o
-                front-end e back-end até a modelagem e configuração do banco de
-                dados.
-                <br /> O objetivo da plataforma é oferecer benefícios e
-                descontos exclusivos para servidores públicos em lojas parceiras
-                do município. O sistema conta também com um painel
-                administrativo completo (Backoffice), permitindo o gerenciamento
-                (cadastro, atualização e desativação) de parceiros e usuários.
-                <br />
-                <span className="font-bold">Stack Tecnológica utilizada:</span>
-                <br />
-                <div className="px-2">
-                  - Framework: Next.js (utilizado tanto para o front-end quanto
-                  para a construção das APIs no back-end).
-                  <br />
-                  - Interface: shadcn/ui para componentes de UI modernos e
-                  responsivos.
-                  <br />
-                  - Persistência de Dados: PostgreSQL como banco de dados,
-                  integrado via Prisma ORM.
-                  <br /> - Infraestrutura: Docker para a conteinerização do
-                  ambiente de desenvolvimento do banco de dados.
-                </div>
+              <div>
+                <Link
+                  href="https://ecossistemainovacao.cariacica.es.gov.br/"
+                  target="_blank"
+                  className="group inline-block overflow-hidden rounded-sm"
+                >
+                  <Image
+                    src="/sistemainovacao.png"
+                    alt="Inova Cariacica"
+                    width={500}
+                    height={500}
+                    className="rounded-sm border-2 border-white/10 shadow-lg transition-all duration-300 ease-out group-hover:scale-105 group-hover:-translate-y-1 group-hover:border-white/40 group-hover:shadow-2xl"
+                  />
+                </Link>
               </div>
             </Card>
           </div>
